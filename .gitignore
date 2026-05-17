@@ -1,0 +1,21 @@
+# Reports (auto-generated, don't commit)
+reports/*.html
+reports/*.csv
+reports/*.log
+reports/INC-*.md
+
+# Keep the reports directory
+!reports/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
+*~
+
+# Sensitive config (add your API keys here, never commit them)
+config/api_keys.sh
+config/*.secret

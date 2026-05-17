@@ -1,0 +1,35 @@
+# SOC SIEM Toolkit — Known Bad IOC List
+# Format: one IOC per line (IP, domain, or hash)
+# Lines starting with # are comments
+# Last updated: 2025-01-01
+
+# ── Malicious IP Addresses ─────────────────────────────────────────────────────
+185.220.101.1
+185.220.101.2
+45.33.32.156
+192.0.2.200
+198.51.100.99
+203.0.113.200
+91.108.4.1
+5.188.86.172
+194.165.16.78
+45.142.212.100
+
+# ── Malicious Domains ──────────────────────────────────────────────────────────
+evil-domain.ru
+malware.evil-domain.ru
+totally-legit-update.ru
+c2-beacon.xyz
+phishing-bank-login.com
+free-software-download.tk
+update-windows-now.net
+secure-paypal-verify.com
+
+# ── Known Malware Hashes (MD5) ─────────────────────────────────────────────────
+44d88612fea8a8f36de82e1278abb02f
+e3b0c44298fc1c149afbf4c8996fb924
+d41d8cd98f00b204e9800998ecf8427e
+
+# ── Known Malware Hashes (SHA-256) ────────────────────────────────────────────
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+aec070645fe53ee3b3763059376134f058cc337247c978add178b6ccdfb0019f
